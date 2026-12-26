@@ -22,7 +22,7 @@ Paper files and shared spreadsheets put survivors at risk and make coordination 
 | **Risk screening** | Risk assessment as part of intake, with escalation of high-risk cases to programme managers |
 | **Referral service directory** | Directory of service providers, including the days each provider is available, used when referring a case |
 | **Multi-organisation** | Several organisations on one system, each seeing only its own cases |
-| **Roles** | Case workers, programme managers, reporting roles and administrators, each with its own access |
+| **Roles** | Five roles, including case workers, supervisors, programme managers and administrators, each with its own access |
 | **Reporting** | Programme reporting and CSV exports |
 | **Concern reports** | Separate channel for reporting concerns |
 | **Bilingual** | English and Somali interface |
